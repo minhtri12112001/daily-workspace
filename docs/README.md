@@ -8,3 +8,8 @@ This folder stores written decisions and supporting notes.
 - `architecture/` for folder structure and system layout
 - `runbooks/` for step-by-step operational guides
 
+## Current Focus
+
+- Discord control setup
+- Binance Futures workflow rules
+- TypeScript tool implementation

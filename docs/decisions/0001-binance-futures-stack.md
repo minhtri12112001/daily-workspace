@@ -48,4 +48,4 @@ We will use:
 - Create a TypeScript tool workspace under `tools/binance-futures/`
 - Define the Discord command and button flow for `binance_futures`
 - Document safety rules for automatic order actions
-
+- Keep a permission checklist in `docs/runbooks/discord-permissions.md`
